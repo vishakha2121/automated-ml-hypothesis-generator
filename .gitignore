@@ -51067,18 +51067,3 @@ Chalo main tumhe ekdum professional aur ready-to-paste README dedeta hoon. Tum a
 
 📋 Ye content copy karo aur README.md me paste karo:
 markdown
-# 🧪 Automated ML Research Hypothesis Generator
-
-An AI-powered research assistant that transforms ML experiment results into testable research hypotheses and validates them through automated controlled experiments.
-
-![Status](https://img.shields.io/badge/status-in%20development-yellow)
-![Python](https://img.shields.io/badge/Python-3.10+-blue)
-![React](https://img.shields.io/badge/React-18-blue)
-![FastAPI](https://img.shields.io/badge/FastAPI-0.100+-green)
-![License](https://img.shields.io/badge/license-MIT-purple)
-
-## 🎯 What It Does
-
-1. **Ingest** ML experiment results (accuracy, loss, hyperparameters, model configs)
-2. **Generate** research hypotheses automatically using Google Gemini API
-3. **Validate** hypotheses by running controlled sklearn experiments
