@@ -51791,36 +51791,3 @@ System runs the controlled experiment → compares baseline vs hypothesis config
 | Layer      | Technology                                      |
 |------------|------------------------------------------------|
 | Frontend   | React, Vite, TailwindCSS, Recharts, Framer Motion |
-| Backend    | Python, FastAPI, SQLAlchemy, Pydantic           |
-| AI         | Google Gemini API (gemini-1.5-flash)            |
-| ML Engine  | scikit-learn, pandas, numpy                     |
-| Database   | SQLite                                          |
-| Testing    | pytest                                          |
-
-## 🏗️ Architecture
-React UI → FastAPI → Gemini API (hypothesis generation)
-↓
-SQLite DB ←→ sklearn Engine (validation)
-
-text
-
-## 🚀 Quick Start
-
-### Backend
-```bash
-cd backend
-python -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
-pip install -r requirements.txt
-echo "GEMINI_API_KEY=your_key_here" > .env
-python run.py
-Frontend
-bash
-cd frontend
-npm install
-npm run dev
-Open http://localhost:5173
-
-📌 Use Case
-
-Built as a practice/portfolio project to explore:
